@@ -1,0 +1,137 @@
+<svg viewBox="0 0 1280 880" xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="1280" height="880" fill="#F5F6F8"/>
+<rect x="0" y="0" width="1280" height="56" fill="#151B33"/>
+<text x="28" y="34" fill="#FFFFFF" font-size="18" font-weight="700">CampusUSA</text>
+<text x="150" y="34" fill="#9AA3C0" font-size="13" font-weight="400">Pipeline Tracker</text>
+<text x="330" y="34" fill="#8891B0" font-size="14" font-weight="500">Pipeline</text>
+<text x="418" y="34" fill="#FFFFFF" font-size="14" font-weight="600">Dashboard</text>
+<rect x="416" y="41" width="76" height="3" rx="1.5" fill="#F59E0B"/>
+<rect x="1090" y="14" width="162" height="28" rx="14" fill="#232B4D"/>
+<circle cx="1114" cy="28" r="10" fill="#F59E0B"/>
+<text x="1114" y="32" text-anchor="middle" fill="#151B33" font-size="10" font-weight="700">PR</text>
+<text x="1132" y="32" fill="#E5E8F2" font-size="12" font-weight="500">Operator · Priya</text>
+<rect x="0" y="56" width="1280" height="54" fill="#FFFFFF"/>
+<line x1="0" y1="110" x2="1280" y2="110" stroke="#E5E7EB" stroke-width="1"/>
+<rect x="28" y="68" width="168" height="30" rx="15" fill="#EEF2FF" stroke="#E0E4FF" stroke-width="1"/><text x="42" y="88" fill="#4338CA" font-size="12.5" font-weight="500">University / MoU  ▾</text>
+<rect x="206" y="68" width="118" height="30" rx="15" fill="#EEF2FF" stroke="#E0E4FF" stroke-width="1"/><text x="220" y="88" fill="#4338CA" font-size="12.5" font-weight="500">Cohort  ▾</text>
+<rect x="334" y="68" width="150" height="30" rx="15" fill="#EEF2FF" stroke="#E0E4FF" stroke-width="1"/><text x="348" y="88" fill="#4338CA" font-size="12.5" font-weight="500">Date range  ▾</text>
+<rect x="1122" y="66" width="130" height="34" rx="8" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1.2"/>
+<text x="1187.0" y="88" text-anchor="middle" fill="#374151" font-size="13" font-weight="600">Export report</text>
+<rect x="28.0" y="126" width="294.0" height="90" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
+<rect x="28.0" y="126" width="6" height="90" rx="3" fill="#4F46E5"/>
+<text x="52.0" y="164" fill="#111827" font-size="24" font-weight="700">187</text>
+<text x="52.0" y="184" fill="#374151" font-size="12.5" font-weight="600">Total Students</text>
+<text x="52.0" y="201" fill="#9CA3AF" font-size="10.5">Across 15 MoUs</text>
+<rect x="338.0" y="126" width="294.0" height="90" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
+<rect x="338.0" y="126" width="6" height="90" rx="3" fill="#10B981"/>
+<text x="362.0" y="164" fill="#111827" font-size="24" font-weight="700">63</text>
+<text x="362.0" y="184" fill="#374151" font-size="12.5" font-weight="600">Placed</text>
+<text x="362.0" y="201" fill="#9CA3AF" font-size="10.5">33.7% overall conversion</text>
+<rect x="648.0" y="126" width="294.0" height="90" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
+<rect x="648.0" y="126" width="6" height="90" rx="3" fill="#3B82F6"/>
+<text x="672.0" y="164" fill="#111827" font-size="24" font-weight="700">104</text>
+<text x="672.0" y="184" fill="#374151" font-size="12.5" font-weight="600">Active in Pipeline</text>
+<text x="672.0" y="201" fill="#9CA3AF" font-size="10.5">Not yet placed or dropped</text>
+<rect x="958.0" y="126" width="294.0" height="90" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
+<rect x="958.0" y="126" width="6" height="90" rx="3" fill="#F59E0B"/>
+<text x="982.0" y="164" fill="#111827" font-size="24" font-weight="700">$186,400</text>
+<text x="982.0" y="184" fill="#374151" font-size="12.5" font-weight="600">Commission Earned</text>
+<text x="982.0" y="201" fill="#9CA3AF" font-size="10.5">Program to date</text>
+<rect x="28" y="232" width="604.0" height="264" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
+<text x="48" y="262" fill="#111827" font-size="14" font-weight="700">Stage-by-Stage Conversion</text>
+<text x="48" y="280" fill="#9CA3AF" font-size="11">All MoUs · current cohort window</text>
+<text x="48" y="288" fill="#374151" font-size="11.5" font-weight="600">Hackathon</text>
+<rect x="48" y="294" width="414.0" height="32" rx="6" fill="#F1F5F9"/>
+<rect x="48" y="294" width="414.0" height="32" rx="6" fill="#F59E0B"/>
+<text x="472.0" y="315" fill="#111827" font-size="12.5" font-weight="700">187</text>
+<text x="517.0" y="315" fill="#6B7280" font-size="10.5">baseline</text>
+<text x="48" y="334" fill="#374151" font-size="11.5" font-weight="600">Course Enrolled</text>
+<rect x="48" y="340" width="414.0" height="32" rx="6" fill="#F1F5F9"/>
+<rect x="48" y="340" width="336.5133689839572" height="32" rx="6" fill="#3B82F6"/>
+<text x="394.5133689839572" y="361" fill="#111827" font-size="12.5" font-weight="700">152</text>
+<text x="517.0" y="361" fill="#6B7280" font-size="10.5">81% conv.</text>
+<text x="48" y="380" fill="#374151" font-size="11.5" font-weight="600">Internship</text>
+<rect x="48" y="386" width="414.0" height="32" rx="6" fill="#F1F5F9"/>
+<rect x="48" y="386" width="261.24064171122996" height="32" rx="6" fill="#8B5CF6"/>
+<text x="319.24064171122996" y="407" fill="#111827" font-size="12.5" font-weight="700">118</text>
+<text x="517.0" y="407" fill="#6B7280" font-size="10.5">78% conv.</text>
+<text x="48" y="426" fill="#374151" font-size="11.5" font-weight="600">Placed</text>
+<rect x="48" y="432" width="414.0" height="32" rx="6" fill="#F1F5F9"/>
+<rect x="48" y="432" width="139.475935828877" height="32" rx="6" fill="#10B981"/>
+<text x="197.475935828877" y="453" fill="#111827" font-size="12.5" font-weight="700">63</text>
+<text x="517.0" y="453" fill="#6B7280" font-size="10.5">53% conv.</text>
+<rect x="648.0" y="232" width="604.0" height="264" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
+<text x="668.0" y="262" fill="#111827" font-size="14" font-weight="700">Commission by Cohort</text>
+<text x="668.0" y="280" fill="#9CA3AF" font-size="11">All MoUs · last 4 cohorts</text>
+<line x1="678.0" y1="332.0" x2="1222.0" y2="332.0" stroke="#F1F5F9" stroke-width="1"/>
+<line x1="678.0" y1="372.0" x2="1222.0" y2="372.0" stroke="#F1F5F9" stroke-width="1"/>
+<line x1="678.0" y1="412.0" x2="1222.0" y2="412.0" stroke="#F1F5F9" stroke-width="1"/>
+<line x1="678.0" y1="452" x2="1222.0" y2="452" stroke="#D1D5DB" stroke-width="1.2"/>
+<rect x="717.44" y="380.8888888888889" width="57.12" height="71.11111111111111" rx="4" fill="#4F46E5"/>
+<text x="746.0" y="372.8888888888889" text-anchor="middle" fill="#111827" font-size="11" font-weight="700">$28,400</text>
+<text x="746.0" y="470" text-anchor="middle" fill="#6B7280" font-size="10.5">HC-2025-04</text>
+<rect x="853.44" y="323.7996870109546" width="57.12" height="128.2003129890454" rx="4" fill="#4F46E5"/>
+<text x="882.0" y="315.7996870109546" text-anchor="middle" fill="#111827" font-size="11" font-weight="700">$51,200</text>
+<text x="882.0" y="470" text-anchor="middle" fill="#6B7280" font-size="10.5">HC-2026-01</text>
+<rect x="989.44" y="292.0" width="57.12" height="160.0" rx="4" fill="#4F46E5"/>
+<text x="1018.0" y="284.0" text-anchor="middle" fill="#111827" font-size="11" font-weight="700">$63,900</text>
+<text x="1018.0" y="470" text-anchor="middle" fill="#6B7280" font-size="10.5">HC-2026-02</text>
+<rect x="1125.44" y="344.5821596244132" width="57.12" height="107.41784037558685" rx="4" fill="#4F46E5"/>
+<text x="1154.0" y="336.5821596244132" text-anchor="middle" fill="#111827" font-size="11" font-weight="700">$42,900</text>
+<text x="1154.0" y="470" text-anchor="middle" fill="#6B7280" font-size="10.5">HC-2026-03</text>
+<rect x="28" y="512" width="1224" height="330" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
+<text x="48" y="542" fill="#111827" font-size="14" font-weight="700">Per-MoU Yield — Segmentable by University × Cohort</text>
+<text x="48" y="560" fill="#9CA3AF" font-size="11">Showing top 6 of 15 universities by student volume</text>
+<text x="48" y="586" fill="#6B7280" font-size="11" font-weight="700">UNIVERSITY / MOU</text>
+<text x="498" y="586" fill="#6B7280" font-size="11" font-weight="700">STUDENTS</text>
+<text x="608" y="586" fill="#6B7280" font-size="11" font-weight="700">PLACED</text>
+<text x="708" y="586" fill="#6B7280" font-size="11" font-weight="700">YIELD</text>
+<text x="998" y="586" fill="#6B7280" font-size="11" font-weight="700">COMMISSION EARNED</text>
+<line x1="48" y1="596" x2="1232" y2="596" stroke="#E5E7EB" stroke-width="1"/>
+<text x="48" y="620" fill="#111827" font-size="12.5" font-weight="600">Anna University</text>
+<text x="498" y="620" fill="#374151" font-size="12.5">24</text>
+<text x="608" y="620" fill="#374151" font-size="12.5">11</text>
+<rect x="708" y="607" width="180" height="10" rx="5" fill="#F1F5F9"/>
+<rect x="708" y="607" width="82.44" height="10" rx="5" fill="#10B981"/>
+<text x="928" y="620" fill="#111827" font-size="12" font-weight="700">45.8%</text>
+<text x="998" y="620" fill="#047857" font-size="12.5" font-weight="700">$21,100</text>
+<rect x="38" y="634" width="1204" height="34" fill="#FAFBFC"/>
+<text x="48" y="654" fill="#111827" font-size="12.5" font-weight="600">SRM University</text>
+<text x="498" y="654" fill="#374151" font-size="12.5">22</text>
+<text x="608" y="654" fill="#374151" font-size="12.5">9</text>
+<rect x="708" y="641" width="180" height="10" rx="5" fill="#F1F5F9"/>
+<rect x="708" y="641" width="73.62" height="10" rx="5" fill="#10B981"/>
+<text x="928" y="654" fill="#111827" font-size="12" font-weight="700">40.9%</text>
+<text x="998" y="654" fill="#047857" font-size="12.5" font-weight="700">$18,400</text>
+<text x="48" y="688" fill="#111827" font-size="12.5" font-weight="600">VIT Vellore</text>
+<text x="498" y="688" fill="#374151" font-size="12.5">19</text>
+<text x="608" y="688" fill="#374151" font-size="12.5">7</text>
+<rect x="708" y="675" width="180" height="10" rx="5" fill="#F1F5F9"/>
+<rect x="708" y="675" width="66.24" height="10" rx="5" fill="#10B981"/>
+<text x="928" y="688" fill="#111827" font-size="12" font-weight="700">36.8%</text>
+<text x="998" y="688" fill="#047857" font-size="12.5" font-weight="700">$14,600</text>
+<rect x="38" y="702" width="1204" height="34" fill="#FAFBFC"/>
+<text x="48" y="722" fill="#111827" font-size="12.5" font-weight="600">PSG College of Technology</text>
+<text x="498" y="722" fill="#374151" font-size="12.5">16</text>
+<text x="608" y="722" fill="#374151" font-size="12.5">8</text>
+<rect x="708" y="709" width="180" height="10" rx="5" fill="#F1F5F9"/>
+<rect x="708" y="709" width="90.0" height="10" rx="5" fill="#10B981"/>
+<text x="928" y="722" fill="#111827" font-size="12" font-weight="700">50.0%</text>
+<text x="998" y="722" fill="#047857" font-size="12.5" font-weight="700">$16,200</text>
+<text x="48" y="756" fill="#111827" font-size="12.5" font-weight="600">Kumaraguru College</text>
+<text x="498" y="756" fill="#374151" font-size="12.5">14</text>
+<text x="608" y="756" fill="#374151" font-size="12.5">4</text>
+<rect x="708" y="743" width="180" height="10" rx="5" fill="#F1F5F9"/>
+<rect x="708" y="743" width="51.48" height="10" rx="5" fill="#10B981"/>
+<text x="928" y="756" fill="#111827" font-size="12" font-weight="700">28.6%</text>
+<text x="998" y="756" fill="#047857" font-size="12.5" font-weight="700">$8,100</text>
+<rect x="38" y="770" width="1204" height="34" fill="#FAFBFC"/>
+<text x="48" y="790" fill="#111827" font-size="12.5" font-weight="600">Coimbatore Institute of Tech.</text>
+<text x="498" y="790" fill="#374151" font-size="12.5">12</text>
+<text x="608" y="790" fill="#374151" font-size="12.5">5</text>
+<rect x="708" y="777" width="180" height="10" rx="5" fill="#F1F5F9"/>
+<rect x="708" y="777" width="75.06" height="10" rx="5" fill="#10B981"/>
+<text x="928" y="790" fill="#111827" font-size="12" font-weight="700">41.7%</text>
+<text x="998" y="790" fill="#047857" font-size="12.5" font-weight="700">$9,800</text>
+<text x="48" y="826" fill="#4F46E5" font-size="12" font-weight="600">View all 15 universities →</text>
+</svg>

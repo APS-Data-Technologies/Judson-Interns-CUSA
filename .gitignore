@@ -1,0 +1,40 @@
+# ---- Environment / secrets ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---- Python / Django ----
+__pycache__/
+*.py[cod]
+*.sqlite3
+db.sqlite3
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+staticfiles/
+media/
+
+# ---- Node / React ----
+node_modules/
+build/
+dist/
+.npm/
+.eslintcache
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# ---- Logs ----
+*.log
+npm-debug.log*
+
+# ---- Docs build artifacts (if any docs get rendered to PDF locally) ----
+docs/**/*.pdf
