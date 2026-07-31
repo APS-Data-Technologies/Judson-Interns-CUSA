@@ -1,0 +1,32 @@
+graph TB
+    subgraph Client["Client Layer — Desktop-first"]
+        A["React SPA<br/>Axios + React Router<br/>Chart library (dashboard)"]
+    end
+
+    subgraph API["Django REST API"]
+        B["Authentication<br/>Token/Session + Role Permissions<br/>(Operator / Admin)"]
+        C["ViewSets, Serializers,<br/>Filters, Pagination"]
+        D["Service Layer<br/>StageTransitionService<br/>CommissionService<br/>YieldAggregationService"]
+    end
+
+    subgraph Data["Data Layer"]
+        E[("PostgreSQL<br/>University/MoU, Cohort,<br/>Student, CourseEnrollment,<br/>Placement, StageEvent (append-only)")]
+    end
+
+    subgraph Infra["Railway Deployment"]
+        F["Backend Service<br/>gunicorn + Django"]
+        G["Frontend Service<br/>Static build"]
+        H[("Managed Postgres Addon")]
+    end
+
+    A -- "HTTPS / JSON (Axios)" --> B
+    B --> C
+    C --> D
+    D -- "ORM" --> E
+
+    F -. hosts .-> C
+    G -. hosts .-> A
+    H -. backs .-> E
+
+    classDef infra fill:#f4f4f4,stroke:#999,stroke-dasharray: 4 3;
+    class F,G,H infra
