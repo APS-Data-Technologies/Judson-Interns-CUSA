@@ -1,0 +1,20 @@
+[tool.black]
+line-length = 88
+target-version = ["py312"]
+extend-exclude = '''
+/(
+  migrations
+  | \.venv
+)/
+'''
+
+[tool.pytest.ini_options]
+DJANGO_SETTINGS_MODULE = "config.settings"
+python_files = ["test_*.py", "*_test.py"]
+# Auto-discovers tests/ everywhere under backend/ (project-level tests/,
+# plus every app's own tests/) rather than a manually maintained list —
+# a manual list is a footgun: it's silently wrong the moment a new app's
+# tests/ isn't added to it, and CI would still pass while quietly not
+# running those tests at all.
+testpaths = ["."]
+norecursedirs = [".venv", "migrations", "staticfiles", "__pycache__", "bin"]

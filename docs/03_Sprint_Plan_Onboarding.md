@@ -8,7 +8,7 @@
 - **Ceremonies:** Sprint Planning (day 1), async daily check-ins, Sprint Review + Retrospective (last day)
 - **Definition of Done:** as defined in `01_Architecture_Overview.md`, Section 8 — copied here as the single source of truth is the Architecture doc; this file just references it so it isn't duplicated (DRY).
 
-## 2. Project Timeline (per Project Scope)
+## 2. Project Timeline (per Project Scope, used as template — Day 1 = Jun 18)
 
 The dates below are taken directly from the Project Scope document and are treated as a fixed template running from **Day 1 (Jun 18)**. All sprint planning in this project follows this schedule.
 
@@ -27,5 +27,4 @@ The dates below are taken directly from the Project Scope document and are treat
 **Tentative Sprint 1 Goal:** *Operators can create a fully-attributed student and advance them through every pipeline stage, with every transition durably logged — nothing else is required to demo this milestone.*
 
 Pulled from the Product Backlog: Epic 0 (foundations), Epic 1 (auth/roles), Epic 2 (University/MoU + Cohort), Epic 3 (student pipeline core).
-
 
