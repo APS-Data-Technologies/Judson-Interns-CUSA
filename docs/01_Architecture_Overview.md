@@ -1,6 +1,6 @@
 # CampusUSA Pipeline Tracker — Architecture & Onboarding Overview
 
-**Status:** Draft for mentor/PM sign-off — Auth decision locked (Token Auth, §2a)
+**Status:** Auth decision locked (Token Auth, §2a); folder structure resolved during Sprint 1 implementation (§4-5, revised from original draft)
 **Prepared during:** Onboarding Week
 **Companion files:** `architecture_diagram.mermaid`, `layout_sketches.svg`
 
@@ -67,48 +67,67 @@ This separation is what makes the SOLID/DRY requirement concrete: view code stay
 
 ## 4. Backend Folder Structure (Django)
 
+**Revised during Sprint 1 implementation** (Epic 0/1) from the original draft below — the
+original proposed a `config/settings/{base,local,production}.py` split and domain apps
+nested under `apps/`. Built and tested instead:
+
 ```
 backend/
-├── config/                  # project settings, split by environment
-│   ├── settings/
-│   │   ├── base.py
-│   │   ├── local.py
-│   │   └── production.py
+├── config/                  # project settings — single file, not split by environment
+│   ├── settings.py           # env-driven throughout (DATABASE_URL, SECRET_KEY, DEBUG, etc.)
+│   │                          # — the same file runs unmodified in local/CI/Railway staging
 │   ├── urls.py
-│   └── wsgi.py
-├── apps/
-│   ├── accounts/             # operator/admin users, roles, permissions
-│   ├── universities/         # University/MoU, HackathonCohort
-│   ├── students/             # Student, StageEvent, StageTransitionService
-│   ├── enrollments/          # CourseEnrollment
-│   ├── placements/           # Placement, CommissionService
-│   ├── dashboard/            # read-only analytics endpoints, YieldAggregationService
-│   └── common/                # shared mixins, permissions, pagination classes
-├── tests/                     # integration tests spanning apps
+│   ├── wsgi.py
+│   └── asgi.py
+├── accounts/                 # operator/admin users, roles, permissions (Epic 1) — flat,
+│                              # not nested under apps/
+├── tests/                    # project-level tests (health check, cross-cutting concerns)
+├── bin/                      # production start script (collectstatic, migrate, gunicorn)
 ├── manage.py
-└── requirements/
-    ├── base.txt
-    ├── local.txt
-    └── production.txt
+├── requirements.txt           # runtime deps only (what Railway actually installs)
+└── requirements-dev.txt       # + pytest, pytest-django, black, flake8
 ```
 
-Each app owns its models, serializers, views, urls, permissions, and tests — one responsibility per app (SRP), shared code goes in `common`, nothing is duplicated across apps (DRY).
+**Why this changed from the original draft:** a settings/base+local+production split and a
+requirements/base+local+production split both solve a problem this project doesn't have —
+meaningfully different configuration *code* per environment. Here, every environment
+(local, CI, Railway staging) runs the identical settings module; the only differences are
+env var *values*, not logic. A single env-driven file achieves the same isolation with less
+to maintain for a two-person team. The `apps/` nesting was dropped for the same reason —
+domain apps (`accounts/`, and `universities/`/`students/`/etc. as they're built) sit flatly
+at `backend/`, which is exactly what Django's own tooling (`django-admin startapp`) expects
+without extra path configuration.
+
+**Future apps follow the same flat pattern:** `universities/`, `students/`, `enrollments/`,
+`placements/`, `dashboard/` will each be their own top-level Django app under `backend/`,
+added story-by-story as their epic is implemented — not created speculatively ahead of need.
+
+Each app owns its models, serializers, views, urls, permissions, and tests — one
+responsibility per app (SRP), shared code goes in a `common/` app if/when duplication across
+apps actually appears (not created preemptively), nothing is duplicated across apps (DRY).
 
 ## 5. Frontend Folder Structure (React)
+
+**Revised alongside §4**, same underlying principle: structure is added when a story actually
+needs it, not created speculatively ahead of content. Built and tested so far (Epic 0/1):
 
 ```
 frontend/
 ├── src/
-│   ├── api/                   # axios instance + one module per resource (students.js, placements.js…)
-│   ├── auth/                  # AuthContext, ProtectedRoute, role-based guards
-│   ├── components/
-│   │   ├── common/            # Button, Table, Modal, LoadingSpinner, ErrorBanner
-│   │   ├── pipeline/           # PipelineBoard, StudentCard, StageAdvanceControl
-│   │   └── dashboard/          # FunnelChart, CommissionTrendChart, MoUTable
-│   ├── pages/                 # route-level components (PipelinePage, StudentDetailPage, DashboardPage, LoginPage)
-│   ├── routes/                # React Router route config
-│   ├── hooks/                 # useStudents, usePlacements, useAuth
-│   └── utils/                 # formatters (currency, dates), constants (STAGES enum)
+│   ├── api/                   # axiosClient.js (the one shared Axios instance + its auth
+│   │                           # interceptor), authStorage.js (shared localStorage helper)
+│   ├── context/                # AuthContext.jsx — named context/ rather than the draft's
+│   │                           # auth/, matching the React convention of naming the folder
+│   │                           # after what it holds (Context Providers), not the domain
+│   ├── components/             # PrivateRoute.jsx so far. The draft's common/pipeline/
+│   │                           # dashboard/ subdivision will appear once Epic 3/later
+│   │                           # epics actually add components that need categorizing —
+│   │                           # a single flat components/ with one file doesn't yet
+│   ├── pages/                  # Home.jsx (placeholder, becomes the pipeline board in
+│   │                           # Story 3.2), Login.jsx
+│   ├── hooks/                  # useAuth.js
+│   └── (routes/ and utils/ not yet created — no route config complex enough to extract
+│        out of App.jsx yet, no formatters/constants needed until Epic 2/3)
 └── package.json
 ```
 
@@ -173,7 +192,7 @@ These are still sketches, not final component code — real component design and
 ## 10. Items Requiring Explicit Sign-Off Before Sprint 1
 
 - [x] Token Auth vs JWT decision (Section 2a) — **Locked: Token Auth**
-- [ ] Folder structures (Sections 4–5)
+- [x] Folder structures (Sections 4–5) — **Resolved during Sprint 1 implementation, revised from the original draft — see the note at the top of each section**
 - [ ] Branching strategy (Section 6)
 - [ ] Environment/CI plan (Section 7)
 - [ ] Definition of Done (Section 8)

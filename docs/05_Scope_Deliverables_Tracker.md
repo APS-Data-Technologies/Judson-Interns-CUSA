@@ -2,10 +2,8 @@
 
 **This is the top-level source of truth for scope-level progress.** `02_Product_Backlog.md` tracks story-level work inside sprints; every story there is tagged with the Deliverable ID it feeds, so sprint progress rolls up into this file automatically as work is checked off.
 
-**Overall scope progress: 1 / 10 complete** *(D1 done; D2 drafted and polished, awaiting human signatures)*
+**Overall scope progress: 3 / 10 complete** *(D1, D3, D4 done; D2 drafted and polished, awaiting human signatures)*
 
-
-> **Format note:** Every deliverable that's primarily a written artifact gets a polished `.docx` for the tracker's Attach action, generated from the Markdown source at (or near) its due date. Markdown stays the editable source of truth in the repo. See the "Docx vs Markdown" table at the bottom of this file for the full plan.
 
 ---
 
@@ -38,34 +36,44 @@
 
 ## D3 — Data Model & API
 **Description:** Models, DRF endpoints, append-only StageEvent log, required MoU attribution
-**Due:** 2026-07-09 | **Status:** ⬜ Not Started | **Blocker:** None (queued for Sprint 1)
+**Due:** 2026-07-09 | **Status:** ✅ Complete (7/7) | **Blocker:** None
 
 | Sub-task | Backlog ID | Status |
 |---|---|---|
-| Project skeleton scaffolded | 0.1 | ⬜ |
-| University/MoU model + seed data | 2.1 | ⬜ |
-| Hackathon Cohort model | 2.2 | ⬜ |
-| Attribution required at student creation | 2.3 | ⬜ |
-| Student model + create endpoint | 3.1 | ⬜ |
-| StageEvent append-only log (no update/delete path) | 3.5 | ⬜ |
-| Stage history endpoint | 3.6 | ⬜ |
+| Project skeleton scaffolded | 0.1 | ✅ Done |
+| University/MoU model + seed data | 2.1 | ✅ Done |
+| Hackathon Cohort model | 2.2 | ✅ Done |
+| Attribution required at student creation | 2.3 | ✅ Done |
+| Student model + create endpoint | 3.1 | ✅ Done |
+| StageEvent append-only log (no update/delete path) | 3.5 | ✅ Done |
+| Stage history endpoint | 3.6 | ✅ Done |
+
+**Evidence:** 63/63 backend tests passing (real Postgres, not mocked), including a test that
+deliberately forces the append-only StageEvent write to fail and confirms the Student row
+rolls back too — the atomicity this deliverable specifically requires. See
+`docs/09_API_Documentation_Epic2_3.md` for the full endpoint reference.
 
 ## D4 — Pipeline UI & Funnel
 **Description:** Operators advance students Hackathon/Course/Internship/Placed with auth
-**Due:** 2026-07-09 | **Status:** ⬜ Not Started | **Blocker:** Depends on D3 (models/API must exist first)
+**Due:** 2026-07-09 | **Status:** ✅ Complete (6/6) | **Blocker:** None
 
 | Sub-task | Backlog ID | Status |
 |---|---|---|
-| Operator login | 1.1 | ⬜ |
-| Admin role | 1.2 | ⬜ |
-| Pipeline board UI | 3.2 | ⬜ |
-| Advance-stage interaction | 3.3 | ⬜ |
-| Mark Dropped (from any stage) | 3.4 | ⬜ |
-| Filter/search board | 3.7 | ⬜ |
+| Operator login | 1.1 | ✅ Done |
+| Admin role | 1.2 | ✅ Done |
+| Pipeline board UI | 3.2 | ✅ Done |
+| Advance-stage interaction | 3.3 | ✅ Done |
+| Mark Dropped (from any stage) | 3.4 | ✅ Done |
+| Filter/search board | 3.7 | ✅ Done |
+
+**Evidence:** Full Playwright browser test of the actual pipeline (login → create student →
+advance through every stage → drop with confirmation → filter/search → role-based access
+control on both the UI route guard and the API), plus manually re-verified end-to-end by you
+on your own machine. Zero console errors throughout.
 
 ## D5 — Commission Calculator
 **Description:** Placement record + auto-computed commission, rate stored per placement
-**Due:** 2026-07-23 | **Status:** ⬜ Not Started | **Blocker:** Depends on D3
+**Due:** 2026-07-23 | **Status:** ⬜ Not Started | **Blocker:** None — D3 complete, ready to start (queued for Sprint 2)
 
 | Sub-task | Backlog ID | Status |
 |---|---|---|
@@ -77,7 +85,7 @@
 
 ## D6 — Per-MoU Yield Dashboard
 **Description:** Stage conversions, placements, commission by university and cohort
-**Due:** 2026-07-23 | **Status:** ⬜ Not Started | **Blocker:** Depends on D3, D5
+**Due:** 2026-07-23 | **Status:** ⬜ Not Started | **Blocker:** Depends on D5 (D3's dependency is now satisfied)
 
 | Sub-task | Backlog ID | Status |
 |---|---|---|
@@ -88,14 +96,14 @@
 
 ## D7 — Staging Deploy & 15 MoUs Loaded
 **Description:** Operator walkthrough written; dry run with mentor
-**Due:** 2026-07-23 | **Status:** ⬜ Not Started | **Blocker:** None (0.3 can start in Sprint 1, independent of features)
+**Due:** 2026-07-23 | **Status:** 🟡 In Progress (partial) | **Blocker:** Railway account access (not an engineering task)
 
 | Sub-task | Backlog ID | Status |
 |---|---|---|
-| Railway staging provisioned | 0.3 | ⬜ |
-| Fifteen universities pre-loaded | 7.1 | ⬜ |
-| Operator walkthrough written | 7.2 | ⬜ |
-| Dry run with mentor completed | — | ⬜ |
+| Railway staging provisioned | 0.3 | 🟡 Code complete, locally verified — actual Railway account setup pending. Full runbook: `docs/07_Railway_Deployment_Runbook.md` |
+| Fifteen universities pre-loaded | 7.1 | ✅ Seed migration loads 15 (currently placeholder names — swapping in the real MoU list is a one-line data migration whenever it's provided, not a schema change) |
+| Operator walkthrough written | 7.2 | 🟡 Partial — `docs/10_Demo_Setup_Guide.md` is a complete technical setup + demo-flow walkthrough, but written for a developer setting the app up from scratch. A pure business-facing operator guide (assuming staging is already live, no dev environment needed) hasn't been separately written yet |
+| Dry run with mentor completed | — | ⬜ Not started — real-world activity, depends on staging actually being live |
 
 ## D8 — Operator Pilot Complete
 **Description:** Two Chennai operators run a real cohort; friction log
